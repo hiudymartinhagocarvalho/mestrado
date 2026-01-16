@@ -1,0 +1,15 @@
+# Pastas de build do Colcon (NUNCA suba isso)
+build/
+install/
+log/
+
+# Arquivos temporários e de sistema
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+
+# Se usar Python
+*.egg-info/
+dist/
